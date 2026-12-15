@@ -70,8 +70,5 @@ Datasets/Avenue/testing_label_mask/{i}_label.mat
 ```bash
 python run.py --dataset ped2   --root Datasets/UCSDped2
 python run.py --dataset avenue --root Datasets/Avenue
-
 ```
 
-
-- Fcluded, and flow is timed on random-noise frames.
